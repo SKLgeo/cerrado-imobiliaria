@@ -165,3 +165,5 @@ html[data-visual=novo] #loginView .login-brand img{border-radius:0;width:230px}
 html[data-tema=noite] :is(.card-estrelas,.qualidade-topo strong){color:#ffc37d}
 .tema-amostra{background:linear-gradient(90deg,#00558c 24%,#f1f6fa 24%)}
 .tema-amostra.noite{background:linear-gradient(90deg,#ff9a68 24%,#021c2e 24%)}
+/* título inteiro no topo: se faltar espaço, quem quebra a linha são os botões */
+@media(min-width:1101px){html[data-visual=novo] .topbar{height:auto;min-height:92px;padding:12px 0;gap:12px 18px}html[data-visual=novo] .topbar>div:first-of-type{flex:1 0 auto;min-width:max-content}html[data-visual=novo] .topbar h1{overflow:visible}html[data-visual=novo] .connection-area{flex:0 1 auto;flex-wrap:wrap;justify-content:flex-end}}
