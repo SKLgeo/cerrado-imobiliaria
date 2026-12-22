@@ -6,6 +6,11 @@ window.SKL_MARCA = {
   "pagina_imovel": "https://sistema.cerradoimobiliaria.com.br/imovel.html",
   "pagina_portal": "https://sistema.cerradoimobiliaria.com.br/portal.html",
   "previas": true,
+  "visual": "novo",
+  "cor_barra": {
+    "dia": "#00406b",
+    "noite": "#021827"
+  },
   "instalador_windows": "https://github.com/SKLgeo/cerrado-imobiliaria-updates/releases/latest/download/Cerrado-Imobiliaria-Instalador.exe",
   "marca_dagua": {
     "imagem": "marca-dagua.png",
